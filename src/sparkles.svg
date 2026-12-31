@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 96">
+  <path id="star" d="M27 29Q30 57 51 60Q30 63 27 91Q24 63 3 60Q24 57 27 29" fill="#ffda74"/>
+  <use href="#star" transform="translate(49 -6) scale(.43)"/>
+  <circle cx="23" cy="21" r="3" fill="#fff5c7"/>
+  <circle cx="62" cy="65" r="4" fill="#fff5c7"/>
+</svg>

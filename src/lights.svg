@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="120" viewBox="0 0 640 120">
+  <defs>
+    <radialGradient id="glass" cx=".35" cy=".35" r=".72">
+      <stop stop-color="#fff"/>
+      <stop offset=".45" stop-color="#fff" stop-opacity=".45"/>
+      <stop offset=".9" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#fff"/>
+      <stop offset=".22" stop-color="#fff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="halo">
+      <circle cy="20" r="44" fill="url(#glow)"/>
+    </mask>
+    <g id="bulb">
+      <path d="M0 0v8" stroke="#101c33" stroke-width="4"/>
+      <rect x="-6" y="6" width="12" height="8" rx="2" fill="#39425c"/>
+      <path d="M-5 8H5" stroke="#788291" stroke-width="2"/>
+      <circle cy="20" r="44" mask="url(#halo)"/>
+      <path id="shape" d="M-5 13C-13 22-6 34 0 34S13 22 5 13Z"/>
+      <use href="#shape" fill="url(#glass)"/>
+    </g>
+  </defs>
+  <path d="M0-12Q320 104 640-12" fill="none" stroke="#050b27" stroke-width="5"/>
+  <path d="M0-14Q320 102 640-14" fill="none" stroke="#52617b" stroke-width="1.5"/>
+  <use href="#bulb" transform="translate(30 -2) rotate(25)" fill="#ff4872"/>
+  <use href="#bulb" transform="translate(94 17) rotate(8)" fill="#ffbd30"/>
+  <use href="#bulb" transform="translate(158 31) rotate(15)" fill="#28faae"/>
+  <use href="#bulb" transform="translate(222 41) rotate(-6)" fill="#fc5485"/>
+  <use href="#bulb" transform="translate(286 45) rotate(7)" fill="#ffbd30"/>
+  <use href="#bulb" transform="translate(351 45) rotate(-3)" fill="#38caff"/>
+  <use href="#bulb" transform="translate(416 41) rotate(-14)" fill="#ff5173"/>
+  <use href="#bulb" transform="translate(481 31) rotate(6)" fill="#ffbd30"/>
+  <use href="#bulb" transform="translate(547 17) rotate(-12)" fill="#27edbf"/>
+  <use href="#bulb" transform="translate(609 -2) rotate(-25)" fill="#ff5279"/>
+</svg>

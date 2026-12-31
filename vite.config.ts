@@ -9,9 +9,9 @@ export default defineConfig({
     VitePWA({
       registerType: "autoUpdate",
       includeAssets: [
-        "gary.avif",
-        "gary.webp",
-        "gary.jpg",
+        "gary-santa.webp",
+        "winter*.webp",
+        "fonts/*.woff2",
         "gary.mp3",
         "song.mp3",
         "icon-192.png",
@@ -19,8 +19,8 @@ export default defineConfig({
       manifest: {
         name: "Gary's Button",
         short_name: "GaryApp",
-        theme_color: "#ffffff",
-        background_color: "#ffffff",
+        theme_color: "#030c46",
+        background_color: "#030c46",
         display: "standalone",
         icons: [
           {

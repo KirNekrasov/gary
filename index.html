@@ -3,8 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="description" content="A simple interactive button brought to you by Gary the kitten." />
-    <title>Gary's Button</title>
+    <meta name="description" content="Celebrate the New Year with Gary the kitten. Tap his button five times for a party!" />
+    <meta name="theme-color" content="#030c46" />
+    <link rel="icon" href="/icon-192.png" />
+    <title>Gary's Button · New Year Party</title>
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta
       name="apple-mobile-web-app-status-bar-style"
@@ -12,31 +14,44 @@
     />
   </head>
   <body>
-    <div class="text">gary has brought you the button</div>
-    <!-- <div class="text-left">because he loves you</div> -->
-
-    <div class="center-content">
-      <button id="btn" class="btn">Жесть кошка&#10;ДЕРЖАТЬСЯ!!!</button>
+    <div class="sky" aria-hidden="true">
+      <div class="snow"></div>
+      <canvas id="fireworks"></canvas>
+      <div class="lights"></div>
     </div>
-
-    <div class="gary-container">
-      <picture>
-        <source srcset="/gary.avif" type="image/avif" />
-        <source srcset="/gary.webp" type="image/webp" />
-        <img 
-          id="gary" 
-          src="/gary.jpg" 
-          alt="Gary" 
-          width="247" 
-          height="181"
-          class="gary-img"
-          fetchpriority="high"
-          decoding="async"
-        />
-      </picture>
-    </div>
-
-    <div class="text">say thank you to gary</div>
+    <button id="sound" type="button" aria-label="Sound" aria-pressed="true" title="Mute sound">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M11 4 5 9H2v6h3l6 5Z" fill="currentColor" />
+        <path class="waves" d="M15 8.5a5 5 0 0 1 0 7M18 5a9.5 9.5 0 0 1 0 14" />
+        <path class="mute" d="m16 9 6 6m0-6-6 6" />
+      </svg>
+    </button>
+    <main>
+      <header>
+        <div class="year"></div>
+        <h1>Happy New Year!</h1>
+      </header>
+      <button id="btn" type="button" aria-describedby="hint">
+        <img id="gary" src="/gary-santa.webp" alt="Gary" width="980" height="980" fetchpriority="high" draggable="false" />
+        <span class="button-face" lang="ru">Жесть кошка<br />ДЕРЖАТЬСЯ!!!</span>
+      </button>
+      <div class="progress" aria-hidden="true">
+        <svg viewBox="0 0 32 32">
+          <g id="paw" fill="currentColor">
+            <ellipse cx="5" cy="14" rx="3.6" ry="5" transform="rotate(-25 5 14)" />
+            <ellipse cx="27" cy="14" rx="3.6" ry="5" transform="rotate(25 27 14)" />
+            <ellipse cx="12" cy="7" rx="3.5" ry="5.2" transform="rotate(-8 12 7)" />
+            <ellipse cx="20" cy="7" rx="3.5" ry="5.2" transform="rotate(8 20 7)" />
+            <path d="M16 14c-4 0-5 3-9 7-5 5-1 11 5 9 3-1 5-1 8 0 6 2 10-4 5-9-4-4-5-7-9-7Z"/>
+          </g>
+        </svg>
+        <svg viewBox="0 0 32 32"><use href="#paw" /></svg>
+        <svg viewBox="0 0 32 32"><use href="#paw" /></svg>
+        <svg viewBox="0 0 32 32"><use href="#paw" /></svg>
+        <svg viewBox="0 0 32 32"><use href="#paw" /></svg>
+      </div>
+      <p id="hint" role="status">5 quick taps to party with Gary</p>
+    </main>
 
     <script type="module" src="/src/index.ts"></script>
   </body>
